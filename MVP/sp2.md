@@ -109,7 +109,7 @@
 - Relatório técnico da 2ª Sprint:[Relatório 5W2H – 2ª Sprint](https://github.com/Smartchain-fatec/API---1-Semestre-SMARTCHAIN/blob/main/Dados/Sprint%202/Relatorio_5W2H-SMARTCHAIN_Sprint2.pdf)
 - Tutorial "Mapeamentos do Ecossistema Industrial e de Serviços de SJC": [Manual de Construção do Power BI](<../Dados/Sprint 2/Manual_Construcao_PowerBI_Observatorio_SJC.pdf>)
 - ATA da 2ª Sprint:[ATA-API SmartChain – 2ª Sprint](https://github.com/Smartchain-fatec/API---1-Semestre-SMARTCHAIN/blob/main/Dados/Sprint%202/ATA-API__SmartChain_Sprint%202.pdf)
-- Backlog da 2ª Sprint:
+- Backlog da 2ª Sprint:[Sprint Backlog – 2ª Sprint](https://github.com/Smartchain-fatec/API---1-Semestre-SMARTCHAIN/blob/main/Dados/Sprint%202/Sprint_Backlog_Sprint2_SmartChain.xlsx)
 - Painel no Power BI: https://github.com/user-attachments/assets/0ea3fb93-3cb8-4152-8897-dc795cecf0ba
 
 
