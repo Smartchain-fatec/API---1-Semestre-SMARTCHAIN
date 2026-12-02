@@ -105,11 +105,11 @@
 
 ## 📂 Anexos / Evidências
 
-- Relatório 5W2H da 2ª Sprint:[Relatorio_5W2H-SMARTCHAIN_Sprint2.docx](../Dados/Sprint%202/Relatorio_5W2H-SMARTCHAIN_Sprint2.docx)
-- Relatório técnico da 2ª Sprint: [Relatório 2° Sprint.docx](../Dados/Sprint%202/Relat%C3%B3rio%202%C2%B0%20Sprint.docx)
+- Relatório 5W2H da 2ª Sprint:
+- Relatório técnico da 2ª Sprint:
 - Tutorial "Mapeamentos do Ecossistema Industrial e de Serviços de SJC": [Manual de Construção do Power BI](<../Dados/Sprint 2/Manual_Construcao_PowerBI_Observatorio_SJC.pdf>)
-- ATA da 2ª Sprint:[ATA da Sprint 2](<../Dados/Sprint 2/ATA-API__SmartChain_Sprint 2 (1).docx>)
-- Backlog da 2ª Sprint: [Sprint Backlog da Sprint 2](<../Dados/Sprint 2/Sprint_Backlog_Sprint2_SmartChain.xlsx>)
+- ATA da 2ª Sprint:
+- Backlog da 2ª Sprint:
 - Painel no Power BI: https://github.com/user-attachments/assets/0ea3fb93-3cb8-4152-8897-dc795cecf0ba
 
 
