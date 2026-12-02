@@ -93,9 +93,9 @@
 ## 📂 Anexos / Evidências
 
 - Base RAIS: <https://drive.google.com/file/d/15lLRUwtJCNYyRlthFJIyRTdSkgRHrXD2/view?usp=drive_link>
-- Manual de tratamento base RAIS:
-- Relatório da 1ª Sprint e Relatório 5W2H:[📄 Relatório 5W2H – 1ª Sprint](https://github.com/Smartchain-fatec/API---1-Semestre-SMARTCHAIN/blob/main/Dados/%20Sprint%201/Relatorio_5W2H-SMARCHAIN.pdf)
-- ATA nº 01/2026 (reunião de 21/09/2026):[📄 ATA-API SmartChain – 1ª Sprint](https://github.com/Smartchain-fatec/API---1-Semestre-SMARTCHAIN/blob/main/Dados/%20Sprint%201/ATA-API_%20SmartChain%201.pdf)
+- Manual de tratamento base RAIS:[ Manual de Tratamento da Base RAIS – 1ª Sprint](https://github.com/Smartchain-fatec/API---1-Semestre-SMARTCHAIN/blob/main/Dados/%20Sprint%201/MANUAL%20DE%20TRATAMENTO%20BASE%20RAIS%20sprint%201.pdf)
+- Relatório da 1ª Sprint e Relatório 5W2H:[ Relatório 5W2H – 1ª Sprint](https://github.com/Smartchain-fatec/API---1-Semestre-SMARTCHAIN/blob/main/Dados/%20Sprint%201/Relatorio_5W2H-SMARCHAIN.pdf)
+- ATA nº 01/2026 (reunião de 21/09/2026):[ ATA-API SmartChain – 1ª Sprint](https://github.com/Smartchain-fatec/API---1-Semestre-SMARTCHAIN/blob/main/Dados/%20Sprint%201/ATA-API_%20SmartChain%201.pdf)
 - Vídeo de demonstração: https://github.com/user-attachments/assets/f5ac651e-a858-4dcf-b270-a5d0caa347a6
 
 
