@@ -135,8 +135,8 @@ As atividades abaixo consideram exclusivamente os registros da Sprint 3 na aba A
 ## 📂 Anexos / Evidências
 
 - **Backlog da Sprint 3:** [Backlog da Sprint 3](https://github.com/Smartchain-fatec/API---1-Semestre-SMARTCHAIN/blob/main/Dados/Sprint%203/Backlog%20da%20Sprint%203.xlsx)
-- **Relatório 5W2H:**
+- **Relatório 5W2H:**[Relatório 5W2H – 3ª Sprint](https://github.com/Smartchain-fatec/API---1-Semestre-SMARTCHAIN/blob/main/Dados/Sprint%203/Relatorio_5W2H-SMARTCHAIN_3_Sprint.pdf)
  - **Dashboard Power BI:**[Visualizar Dashboard no Power BI](https://app.powerbi.com/view?r=eyJrIjoiOTExMzVhNDgtZTA2Yi00NThmLWFhYTktNGZhZjJjMWY5YzM2IiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9)
-- **Relatório técnico:**
+- **Relatório técnico:**[Relatório Final da API – 3ª Sprint](https://github.com/Smartchain-fatec/API---1-Semestre-SMARTCHAIN/blob/main/Dados/Sprint%203/Relat%C3%B3rio%20API%20%281%29.pdf)
 - **Vídeo demonstrativo:** [Clique aqui para assistir à apresentação completa](https://www.youtube.com/watch?v=-GkQ_ncszCY)
-- **ATA sprint 3:** 
+- **ATA sprint 3:** [ATA-API SmartChain – 3ª Sprint](https://github.com/Smartchain-fatec/API---1-Semestre-SMARTCHAIN/blob/main/Dados/Sprint%203/ATA-API_SmartChain_Sprint_3.pdf), [ATA 04 – Comunicado da 3ª Sprint](https://github.com/Smartchain-fatec/API---1-Semestre-SMARTCHAIN/blob/main/Dados/Sprint%203/ATA_04_SmartChain_Comunicado_Sprint_3.pdf)
